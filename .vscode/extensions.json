@@ -1,0 +1,20 @@
+{
+    "recommendations": [
+        "charliermarsh.ruff",
+        "astral-sh.ty",
+        "ms-python.python",
+        "ms-python.debugpy",
+        "tamasfe.even-better-toml",
+        "redhat.vscode-yaml",
+        "timonwong.shellcheck",
+        "davidanson.vscode-markdownlint"
+    ],
+    "unwantedRecommendations": [
+        "ms-python.vscode-pylance",
+        "ms-python.mypy-type-checker",
+        "ms-python.flake8",
+        "ms-python.black-formatter",
+        "ms-python.isort",
+        "ms-python.pylint"
+    ]
+}
